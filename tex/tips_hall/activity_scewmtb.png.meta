@@ -1,0 +1,30 @@
+{
+  "ver": "2.0.0",
+  "uuid": "5b3a32c9-60be-4290-a013-70d63314963e",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "subMetas": {
+    "activity_scewmtb": {
+      "ver": "1.0.3",
+      "uuid": "d37b4a93-515f-478c-bcc0-570f3175b79c",
+      "rawTextureUuid": "5b3a32c9-60be-4290-a013-70d63314963e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 171,
+      "height": 157,
+      "rawWidth": 171,
+      "rawHeight": 157,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

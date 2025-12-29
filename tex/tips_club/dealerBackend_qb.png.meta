@@ -1,0 +1,30 @@
+{
+  "ver": "2.0.0",
+  "uuid": "cf604ca8-359d-49ed-96fb-5b48b087da37",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "subMetas": {
+    "dealerBackend_qb": {
+      "ver": "1.0.3",
+      "uuid": "ce266bbb-1b18-419c-9dbf-3fcc7a126bc2",
+      "rawTextureUuid": "cf604ca8-359d-49ed-96fb-5b48b087da37",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 100,
+      "height": 66,
+      "rawWidth": 100,
+      "rawHeight": 66,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

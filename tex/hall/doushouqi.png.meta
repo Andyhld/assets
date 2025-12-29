@@ -1,0 +1,30 @@
+{
+  "ver": "2.0.0",
+  "uuid": "281105c2-63ef-4e01-a0a3-686bd959269e",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "subMetas": {
+    "doushouqi": {
+      "ver": "1.0.3",
+      "uuid": "de063a75-031f-45e7-ba86-79271c3e5945",
+      "rawTextureUuid": "281105c2-63ef-4e01-a0a3-686bd959269e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 151,
+      "height": 159,
+      "rawWidth": 151,
+      "rawHeight": 159,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

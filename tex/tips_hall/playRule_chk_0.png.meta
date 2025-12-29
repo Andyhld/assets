@@ -1,0 +1,30 @@
+{
+  "ver": "2.0.0",
+  "uuid": "d45590e9-3ae5-45cd-b31b-2c1064384941",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "subMetas": {
+    "playRule_chk_0": {
+      "ver": "1.0.3",
+      "uuid": "b9ec1327-85f6-44bf-ab46-947a92d95498",
+      "rawTextureUuid": "d45590e9-3ae5-45cd-b31b-2c1064384941",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 171,
+      "height": 74,
+      "rawWidth": 171,
+      "rawHeight": 74,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

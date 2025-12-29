@@ -1,0 +1,30 @@
+{
+  "ver": "2.0.0",
+  "uuid": "0a08d1e1-2fb0-4650-b13b-c20018192623",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "subMetas": {
+    "wanfa": {
+      "ver": "1.0.3",
+      "uuid": "ae9f874d-cb7b-477f-b997-c0563dfd3c39",
+      "rawTextureUuid": "0a08d1e1-2fb0-4650-b13b-c20018192623",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 105,
+      "height": 41,
+      "rawWidth": 105,
+      "rawHeight": 41,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

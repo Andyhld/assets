@@ -1,0 +1,30 @@
+{
+  "ver": "2.0.0",
+  "uuid": "40b91d57-8bd1-4313-989a-fcb76bd7895a",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "subMetas": {
+    "shangc": {
+      "ver": "1.0.3",
+      "uuid": "7aabe5e4-e907-4ea3-8c0d-0f1b361a1687",
+      "rawTextureUuid": "40b91d57-8bd1-4313-989a-fcb76bd7895a",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 59,
+      "height": 32,
+      "rawWidth": 59,
+      "rawHeight": 32,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}
